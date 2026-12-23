@@ -10,3 +10,6 @@
   - [Backend](#backend)
   - [Frontend](#frontend)
 - [Cross-compilation](#cross-compilation)
+
+### Client Examples
+- [Airsonic Advanced](Airsonic-Advanced)
